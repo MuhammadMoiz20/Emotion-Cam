@@ -1,0 +1,74 @@
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.coverage
+.coverage*
+.cache/
+.pytest_cache/
+.eggs/
+*.egg
+*.egg-info/
+
+# Virtual environments
+venv/
+.env/
+.env*/
+.virtualenv/
+virtual/
+virtual/**
+
+# Build/Dist
+build/
+dist/
+
+# Jupyter/Notebook
+.ipynb_checkpoints/
+
+# Logs
+logs/
+*.log
+
+# Datasets and outputs
+# (Keep code in repo; large data stays local)
+data/
+datasets/
+fer2013/
+
+# Models and checkpoints
+models/*.pth
+models/*.pt
+models/*.onnx
+models/*.ckpt
+
+# OpenCV and cache artifacts
+*.avi
+*.mp4
+*.mov
+*.webm
+
+# IDE/editor config
+.vscode/
+.idea/
+*.code-workspace
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# KaggleHub cache
+.kaggle/
+.kagglehub/
+
+# Local configs/secrets
+*.env
+.env.local
+.env.development
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+~$*
