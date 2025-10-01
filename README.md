@@ -173,6 +173,10 @@ This project is intended for educational and research use. Please ensure complia
 ## Acknowledgments
 - FER2013 dataset authors
 - PyTorch, Torchvision, and OpenCV communities
+
+---
+
+Documentation update: Expanded guidance and setup notes (Oct 2025).
 ```bash
 python train.py --dataset_path <path_to_dataset> --epochs 50 --batch_size 64
 ```
