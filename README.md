@@ -327,3 +327,5 @@ Feel free to submit issues, fork the repository, and create pull requests for an
 ## Author
 - Muhammad Moiz — GitHub: [@MuhammadMoiz20](https://github.com/MuhammadMoiz20)
 
+Documentation update: Added author signature and profile link (Nov 2025).
+
